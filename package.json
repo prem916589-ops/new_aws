@@ -1,0 +1,12 @@
+{
+  "name": "learn-aws-react-project",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm ci --prefix aws-yt",
+    "install:app": "npm ci --prefix aws-yt",
+    "build": "npm run build --prefix aws-yt",
+    "dev": "npm run dev --prefix aws-yt",
+    "lint": "npm run lint --prefix aws-yt",
+    "preview": "npm run preview --prefix aws-yt"
+  }
+}
