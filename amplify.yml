@@ -1,0 +1,16 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci --prefix aws-yt
+    build:
+      commands:
+        - npm run build --prefix aws-yt
+  artifacts:
+    baseDirectory: aws-yt/dist
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - aws-yt/node_modules/**/*
