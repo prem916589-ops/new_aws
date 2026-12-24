@@ -6,7 +6,7 @@ frontend:
         - npm ci --prefix aws-yt
     build:
       commands:
-        - npm run build --prefix aws-yt
+        - npm run build
   artifacts:
     baseDirectory: dist
     files:
