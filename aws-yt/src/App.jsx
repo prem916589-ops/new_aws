@@ -47,7 +47,7 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-copy">
             <p className="eyebrow"><span /> Learn cloud, build with confidence</p>
-            <h1>Make AWS feel <em>less like a maze.</em></h1>
+            <h1>Prem AWS feel <em>less like a maze.</em></h1>
             <p className="hero-lede">Clear, practical lessons for developers who want to understand the cloud, build real projects, and know what to learn next.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#products">Browse programs <ArrowIcon /></a>
