@@ -8,7 +8,7 @@ frontend:
       commands:
         - npm run build --prefix aws-yt
   artifacts:
-    baseDirectory: aws-yt/dist
+    baseDirectory: dist
     files:
       - '**/*'
   cache:
